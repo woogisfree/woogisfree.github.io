@@ -1,0 +1,11 @@
+title: woogisfree
+description: 직접 재현하고 고쳐 본 실험 기록
+lang: ko
+timezone: Asia/Seoul
+url: https://woogisfree.github.io
+permalink: /posts/:title/
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+exclude:
+  - README.md
